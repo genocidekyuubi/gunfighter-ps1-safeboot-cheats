@@ -1,0 +1,16 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+*.bak
+
+# Emulator configs, backups, and disc images (never commit)
+*.ini
+*.bin
+*.cue
+*.chd
+*.iso
+*.pbp
+backups/
